@@ -1,0 +1,67 @@
+{
+  "summary": {
+    "A": {
+      "count": 5,
+      "mean": 78.2,
+      "min": 65.0,
+      "max": 90.0
+    },
+    "B": {
+      "count": 5,
+      "mean": 78.6,
+      "min": 60.0,
+      "max": 92.0
+    }
+  },
+  "records": [
+    {
+      "id": "1",
+      "name": "Aarav",
+      "category": "A",
+      "score": 90.0,
+      "status": "Pass"
+    },
+    {
+      "id": "3",
+      "name": "Chetan",
+      "category": "B",
+      "score": 85.0,
+      "status": "Pass"
+    },
+    {
+      "id": "5",
+      "name": "Esha",
+      "category": "A",
+      "score": 78.0,
+      "status": "Pass"
+    },
+    {
+      "id": "6",
+      "name": "Farhan",
+      "category": "B",
+      "score": 92.0,
+      "status": "Pass"
+    },
+    {
+      "id": "8",
+      "name": "Harsh",
+      "category": "B",
+      "score": 80.0,
+      "status": "Pass"
+    },
+    {
+      "id": "9",
+      "name": "Ira",
+      "category": "A",
+      "score": 88.0,
+      "status": "Pass"
+    },
+    {
+      "id": "10",
+      "name": "Jay",
+      "category": "B",
+      "score": 76.0,
+      "status": "Pass"
+    }
+  ]
+}
